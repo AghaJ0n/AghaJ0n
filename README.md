@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/warm-banner-motion.svg" alt="AghaJ0n | MRR — Curiosity. Code. Real-world solutions." width="100%">
+  <img src="./assets/warm-banner-vivid.svg" alt="AghaJ0n | MRR — Curiosity. Code. Real-world solutions." width="100%">
 </p>
 
 <h3 align="center">👋 Hey, I'm AghaJ0n — welcome to my corner of GitHub!</h3>
