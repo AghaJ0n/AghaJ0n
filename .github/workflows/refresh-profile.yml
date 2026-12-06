@@ -1,0 +1,39 @@
+name: Refresh public profile
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 4 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/refresh-profile.yml'
+      - 'scripts/refresh_profile.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mrr-public-profile-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout profile
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Generate public activity and recent projects
+        run: python3 scripts/refresh_profile.py
+      - name: Save updated public data
+        run: |
+          git add README.md assets/public-activity.svg
+          if git diff --cached --quiet; then
+            echo "No profile changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh public profile data"
+          git push origin HEAD:main
