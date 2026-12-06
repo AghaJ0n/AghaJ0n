@@ -9,6 +9,16 @@
   <a href="https://github.com/AghaJ0n#year-list-container"><img alt="My activity" src="https://img.shields.io/badge/My_activity-F6BC65?style=for-the-badge&logo=github&logoColor=542737"></a>
 </p>
 
+<p align="center">
+  <a href="#mrr-en"><img alt="English" src="https://img.shields.io/badge/English-9B3444?style=for-the-badge&logoColor=white"></a>
+  <a href="#mrr-fa"><img alt="فارسی" src="https://img.shields.io/badge/%D9%81%D8%A7%D8%B1%D8%B3%DB%8C-F6BC65?style=for-the-badge&logoColor=542737"></a>
+  <a href="#mrr-downloads"><img alt="Downloads" src="https://img.shields.io/badge/Downloads-C54B39?style=for-the-badge&logoColor=white"></a>
+  <a href="#mrr-knowledge"><img alt="Knowledge Base" src="https://img.shields.io/badge/Knowledge_Base-583044?style=for-the-badge&logoColor=white"></a>
+  <a href="#mrr-feedback"><img alt="Feedback" src="https://img.shields.io/badge/Feedback-E76F51?style=for-the-badge&logoColor=white"></a>
+</p>
+
+<a name="mrr-en"></a>
+
 ## 🌅 A little about me
 
 I'm an independent developer who enjoys figuring out how things work — and making them work better. Sometimes that means writing a script; sometimes it's diagnosing a stubborn computer or experimenting with AI.
@@ -64,13 +74,60 @@ A dedicated repository for DrAsnad software updates.
 
 [![Explore DrAsnad](https://img.shields.io/badge/Explore_repository-C54B39?style=flat-square&logo=github&logoColor=white)](https://github.com/AghaJ0n/DrAsnad-Updates)
 
+<a name="mrr-downloads"></a>
+
+## 📥 Download center
+
+Get published software releases directly from GitHub.
+
+<p>
+  <a href="https://github.com/AghaJ0n/MobileConnector/releases/latest"><img alt="MobileConnector latest release" src="https://img.shields.io/badge/MobileConnector-Latest_release-C54B39?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://github.com/AghaJ0n/MobileConnector/releases"><img alt="All MobileConnector releases" src="https://img.shields.io/badge/All_releases-F6BC65?style=for-the-badge&logo=github&logoColor=542737"></a>
+</p>
+
+<!-- MRR:DOWNLOADS:START -->
+_Release statistics awaiting automated refresh._
+<!-- MRR:DOWNLOADS:END -->
+
+<sub>Downloads count GitHub release assets, not repository clones. A project without a published release has no downloadable package listed here.</sub>
+
+<a name="mrr-feedback"></a>
+
+## 💬 Feedback & collaboration
+
+<p>
+  <a href="https://github.com/AghaJ0n/MobileConnector/issues/new?title=%5BBug%5D%20"><img alt="Report MobileConnector bug" src="https://img.shields.io/badge/Report_a_bug-9B3444?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://github.com/AghaJ0n/MobileConnector/issues/new?title=%5BFeature%5D%20"><img alt="Suggest MobileConnector feature" src="https://img.shields.io/badge/Suggest_a_feature-F6BC65?style=for-the-badge&logo=github&logoColor=542737"></a>
+  <a href="https://github.com/AghaJ0n/ravan-ai/issues"><img alt="ravan-ai feedback" src="https://img.shields.io/badge/ravan--ai_feedback-583044?style=for-the-badge&logo=github&logoColor=white"></a>
+</p>
+
+When reporting an issue, describe what happened, what you expected, and how to reproduce it. Please remove private information from logs.
+
+<a name="mrr-knowledge"></a>
+
+## 📚 MRR Knowledge Base | مرکز دانش آقاجون
+
+Practical notes, commands and troubleshooting guides.
+
+<p>
+  <a href="./knowledge/README.md"><img alt="Open MRR Knowledge Base" src="https://img.shields.io/badge/Knowledge_Base-9B3444?style=for-the-badge&logo=github&logoColor=white"></a>
+</p>
+
+- [PowerShell — System inventory and automatic clipboard](./knowledge/powershell.md)
+- [Windows — Read-only diagnostics](./knowledge/windows.md)
+- [Android — ADB connection troubleshooting](./knowledge/android-adb.md)
+
 ## 📈 A little progress, every day
+
+<!-- MRR:STATS:START -->
+_Public project statistics awaiting automated refresh._
+<!-- MRR:STATS:END -->
 
 <p align="center">
   <img src="./assets/public-activity.svg" alt="Public GitHub events over the last 14 days" width="100%">
 </p>
 
-<sub>Automatically refreshed daily from public GitHub data. Counts are API events, not total contributions; the profile repository is excluded.</sub>
+<sub>Automatically refreshed daily from public GitHub data. Counts and the animated trail represent public API events, not total contributions; the profile repository is excluded.</sub>
 
 ### 🌱 Recently updated public projects
 
@@ -94,12 +151,16 @@ A dedicated repository for DrAsnad software updates.
 
 ---
 
+<a name="mrr-fa"></a>
+
 <div dir="rtl" align="right">
 <h2>🌻 سلام، من آقاجونم!</h2>
 <h3>از پیدا کردن راه‌حل برای مشکلات واقعی لذت می‌برم؛ از یک اسکریپت کوچک برای ویندوز گرفته تا ساخت برنامه‌های اندرویدی، عیب‌یابی کامپیوتر و ابزارهای هوش مصنوعی.</h3>
 <h3>دوست دارم کارهای پیچیده را ساده‌تر کنم، از تجربه‌های جدید یاد بگیرم و چیزی بسازم که واقعاً به کار آدم‌ها بیاید.</h3>
 <h2>🔥 مسیر کاری من</h2>
 <h3>اول مسئله را می‌فهمم، بعد راه‌حل می‌سازم، آزمایش می‌کنم و از نتیجه یاد می‌گیرم. برای من هر مشکل، فرصتی برای یادگیری و ساختن یک ابزار بهتر است.</h3>
+<h2>📚 مرکز دانش و دانلود</h2>
+<h3><a href="#mrr-knowledge">راهنماها و ترفندهای کاربردی</a> · <a href="#mrr-downloads">دریافت نرم‌افزارها</a> · <a href="#mrr-feedback">گزارش ایراد و پیشنهاد قابلیت</a></h3>
 <h2>💡 نگاه من به تکنولوژی</h2>
 <h3>بهترین ابزار لزوماً پیچیده‌ترین ابزار نیست؛ گاهی یک راه‌حل کوچک و درست، از صدها خط کد ارزشمندتر است.</h3>
 </div>
