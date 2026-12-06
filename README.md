@@ -61,8 +61,8 @@ A dedicated repository for DrAsnad software updates.
 ### 🌱 Recently updated public projects
 
 <!-- MRR:RECENT:START -->
-- [ravan-ai](https://github.com/AghaJ0n/ravan-ai)
-- [DrAsnad-Updates](https://github.com/AghaJ0n/DrAsnad-Updates)
+- [DrAsnad-Updates](https://github.com/AghaJ0n/DrAsnad-Updates) — last push: 2026-12-06
+- [ravan-ai](https://github.com/AghaJ0n/ravan-ai) — last push: 2026-10-13
 <!-- MRR:RECENT:END -->
 
 ## 🧭 From problem to solution

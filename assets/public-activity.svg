@@ -1,1 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="180" viewBox="0 0 1000 180" role="img" aria-labelledby="title"><title id="title">Public activity awaiting the first automated refresh</title><style>.panel{fill:#fff6e9;stroke:#e9c9ae}.text{fill:#57263b}.sub{fill:#694653}@media(prefers-color-scheme:dark){.panel{fill:#281e29;stroke:#754354}.text{fill:#ffe6b3}.sub{fill:#f1d8ce}}</style><rect class="panel" x="1" y="1" width="998" height="178" rx="20" stroke-width="2"/><circle cx="75" cy="85" r="32" fill="#F6BC65"/><path d="M55 92l13-14 12 9 16-21" fill="none" stroke="#9B3444" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><g font-family="Arial, Helvetica, sans-serif"><text class="text" x="130" y="76" font-size="29" font-weight="700">Public activity / 14 days</text><text class="sub" x="130" y="111" font-size="22">Awaiting first automated refresh — no sample data.</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-labelledby="title desc">
+<title id="title">Public GitHub activity</title>
+<desc id="desc">0 public events returned by the API in the last 14 UTC days; profile repository excluded.</desc>
+<style>.panel{fill:#fff6e9;stroke:#e9c9ae}.head{fill:#57263b}.body{fill:#694653}.grid{stroke:#d9b8a7}.zero{fill:#e2cfc0}@media(prefers-color-scheme:dark){.panel{fill:#281e29;stroke:#754354}.head{fill:#ffe6b3}.body{fill:#f1d8ce}.grid{stroke:#754354}.zero{fill:#654553}}</style>
+<defs><linearGradient id="warm" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#F6BC65"/><stop offset="1" stop-color="#C54B39"/></linearGradient></defs>
+<rect class="panel" x="1" y="1" width="998" height="268" rx="20" stroke-width="2"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text class="head" x="35" y="39" font-size="26" font-weight="700">Public activity / 14 days</text>
+<text class="head" x="965" y="39" text-anchor="end" font-size="26" font-weight="700">0 events</text>
+<path class="grid" d="M37 196H963" fill="none"/>
+<rect x="43" y="192" width="46" height="4" rx="5" class="zero"><title>2026-11-23: 0 public events</title></rect>
+<text class="body" x="66" y="218" font-size="14" text-anchor="middle">23</text>
+<rect x="109" y="192" width="46" height="4" rx="5" class="zero"><title>2026-11-24: 0 public events</title></rect>
+<text class="body" x="132" y="218" font-size="14" text-anchor="middle">24</text>
+<rect x="175" y="192" width="46" height="4" rx="5" class="zero"><title>2026-11-25: 0 public events</title></rect>
+<text class="body" x="198" y="218" font-size="14" text-anchor="middle">25</text>
+<rect x="241" y="192" width="46" height="4" rx="5" class="zero"><title>2026-11-26: 0 public events</title></rect>
+<text class="body" x="264" y="218" font-size="14" text-anchor="middle">26</text>
+<rect x="307" y="192" width="46" height="4" rx="5" class="zero"><title>2026-11-27: 0 public events</title></rect>
+<text class="body" x="330" y="218" font-size="14" text-anchor="middle">27</text>
+<rect x="373" y="192" width="46" height="4" rx="5" class="zero"><title>2026-11-28: 0 public events</title></rect>
+<text class="body" x="396" y="218" font-size="14" text-anchor="middle">28</text>
+<rect x="439" y="192" width="46" height="4" rx="5" class="zero"><title>2026-11-29: 0 public events</title></rect>
+<text class="body" x="462" y="218" font-size="14" text-anchor="middle">29</text>
+<rect x="505" y="192" width="46" height="4" rx="5" class="zero"><title>2026-11-30: 0 public events</title></rect>
+<text class="body" x="528" y="218" font-size="14" text-anchor="middle">30</text>
+<rect x="571" y="192" width="46" height="4" rx="5" class="zero"><title>2026-12-01: 0 public events</title></rect>
+<text class="body" x="594" y="218" font-size="14" text-anchor="middle">01</text>
+<rect x="637" y="192" width="46" height="4" rx="5" class="zero"><title>2026-12-02: 0 public events</title></rect>
+<text class="body" x="660" y="218" font-size="14" text-anchor="middle">02</text>
+<rect x="703" y="192" width="46" height="4" rx="5" class="zero"><title>2026-12-03: 0 public events</title></rect>
+<text class="body" x="726" y="218" font-size="14" text-anchor="middle">03</text>
+<rect x="769" y="192" width="46" height="4" rx="5" class="zero"><title>2026-12-04: 0 public events</title></rect>
+<text class="body" x="792" y="218" font-size="14" text-anchor="middle">04</text>
+<rect x="835" y="192" width="46" height="4" rx="5" class="zero"><title>2026-12-05: 0 public events</title></rect>
+<text class="body" x="858" y="218" font-size="14" text-anchor="middle">05</text>
+<rect x="901" y="192" width="46" height="4" rx="5" class="zero"><title>2026-12-06: 0 public events</title></rect>
+<text class="body" x="924" y="218" font-size="14" text-anchor="middle">06</text>
+<text class="body" x="35" y="250" font-size="15">23 Nov - 06 Dec 2026 UTC | API events, not contribution totals | profile excluded</text></g></svg>
