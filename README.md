@@ -29,12 +29,24 @@ I'm an independent developer who enjoys figuring out how things work — and mak
   <img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-9C3C50?style=for-the-badge&logo=powershell&logoColor=white">
   <img alt="Python" src="https://img.shields.io/badge/Python-F6BC65?style=for-the-badge&logo=python&logoColor=542737">
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-FFD88C?style=for-the-badge&logo=javascript&logoColor=542737">
+  <img alt="C#" src="https://img.shields.io/badge/C%23-9B3444?style=for-the-badge&logo=dotnet&logoColor=white">
+  <img alt=".NET" src="https://img.shields.io/badge/.NET-F6BC65?style=for-the-badge&logo=dotnet&logoColor=542737">
   <img alt="Android" src="https://img.shields.io/badge/Android-F08A62?style=for-the-badge&logo=android&logoColor=542737">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-B9433D?style=for-the-badge&logoColor=white">
   <img alt="GitHub" src="https://img.shields.io/badge/GitHub-583044?style=for-the-badge&logo=github&logoColor=white">
 </p>
 
 ## ✨ Projects to explore
+
+<a href="https://github.com/AghaJ0n/MobileConnector"><img src="./assets/project-mobileconnector.svg" alt="MobileConnector — mirror and control Android from Windows over USB or Wi-Fi" width="100%"></a>
+
+A Windows application for connecting, mirroring and controlling Android devices using ADB and scrcpy, with wireless pairing, reconnect, display settings and portable builds.
+
+[![Explore MobileConnector](https://img.shields.io/badge/Explore_repository-C54B39?style=flat-square&logo=github&logoColor=white)](https://github.com/AghaJ0n/MobileConnector)
+[![Releases](https://img.shields.io/github/v/release/AghaJ0n/MobileConnector?style=flat-square&color=F6BC65)](https://github.com/AghaJ0n/MobileConnector/releases)
+[![Build](https://github.com/AghaJ0n/MobileConnector/actions/workflows/build.yml/badge.svg)](https://github.com/AghaJ0n/MobileConnector/actions/workflows/build.yml)
+[![Stars](https://img.shields.io/github/stars/AghaJ0n/MobileConnector?style=flat-square&color=E77C55)](https://github.com/AghaJ0n/MobileConnector/stargazers)
+
 
 <a href="https://github.com/AghaJ0n/ravan-ai"><img src="./assets/project-ravan.svg" alt="ravan-ai — Persian AI workflows" width="100%"></a>
 
