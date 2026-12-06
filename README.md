@@ -82,11 +82,13 @@ A dedicated repository for DrAsnad software updates.
 ## 🧭 From problem to solution
 
 <p align="center">
-  <img alt="01 Understand" src="https://img.shields.io/badge/01-Understand-9B3444?style=for-the-badge&labelColor=37182C">
-  <img alt="02 Build" src="https://img.shields.io/badge/02-Build-C54B39?style=for-the-badge&labelColor=37182C">
-  <img alt="03 Test" src="https://img.shields.io/badge/03-Test-F4773D?style=for-the-badge&labelColor=37182C">
-  <img alt="04 Improve" src="https://img.shields.io/badge/04-Improve-F6BC65?style=for-the-badge&labelColor=37182C">
+  <a href="https://docs.github.com/en/get-started/start-your-journey/planning-your-work" title="01 Understand — practical guide"><img alt="01 Understand" src="https://img.shields.io/badge/01-Understand-9B3444?style=for-the-badge&labelColor=37182C"></a>
+  <a href="https://docs.github.com/en/get-started/using-github/hello-world" title="02 Build — practical guide"><img alt="02 Build" src="https://img.shields.io/badge/02-Build-C54B39?style=for-the-badge&labelColor=37182C"></a>
+  <a href="https://learn.microsoft.com/dotnet/core/testing/" title="03 Test — practical guide"><img alt="03 Test" src="https://img.shields.io/badge/03-Test-F4773D?style=for-the-badge&labelColor=37182C"></a>
+  <a href="https://docs.github.com/en/pull-requests/how-tos/review-pull-requests/incorporating-feedback-in-your-pull-request" title="04 Improve — practical guide"><img alt="04 Improve" src="https://img.shields.io/badge/04-Improve-F6BC65?style=for-the-badge&labelColor=37182C"></a>
 </p>
+
+<p align="center"><sub>Click any step to explore a practical guide.</sub></p>
 
 > Understand the problem first. Build the simplest useful solution, test it, and keep improving.
 
