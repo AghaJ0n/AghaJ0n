@@ -1,66 +1,60 @@
-<h1 align="center">Hi, I'm AghaJ0n 👋</h1>
-<p align="center"><strong>Independent Developer · MRR</strong></p>
-<p align="center">AI & Automation • Windows & Android Tools • IT Troubleshooting</p>
 <p align="center">
-  <a href="https://github.com/AghaJ0n?tab=repositories">Repositories</a> ·
-  <a href="https://github.com/AghaJ0n#year-list-container">GitHub Activity</a>
+  <img src="./assets/warm-banner.svg" alt="AghaJ0n | MRR — Curiosity. Code. Real-world solutions." width="100%">
 </p>
 
----
+<h3 align="center">👋 Hey, I'm AghaJ0n — welcome to my corner of GitHub!</h3>
 
-## About me
+<p align="center">
+  <a href="https://github.com/AghaJ0n?tab=repositories"><img alt="Explore my projects" src="https://img.shields.io/badge/Explore_my_projects-C54B39?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://github.com/AghaJ0n#year-list-container"><img alt="My activity" src="https://img.shields.io/badge/My_activity-F6BC65?style=for-the-badge&logo=github&logoColor=542737"></a>
+</p>
 
-I enjoy building practical software and automating repetitive tasks. My interests range from AI-assisted development to Windows utilities, Android applications, computer diagnostics, and Persian localization.
+## 🌅 A little about me
 
-## What I work on
+I'm an independent developer who enjoys figuring out how things work — and making them work better. Sometimes that means writing a script; sometimes it's diagnosing a stubborn computer or experimenting with AI.
 
-| Area | Focus |
-| --- | --- |
-| AI & automation | Prompt workflows, AI-assisted tools, and repetitive task automation |
-| Windows | PowerShell utilities, driver backup and recovery, and system diagnostics |
-| Android | Practical applications and everyday tools |
-| IT support | Hardware, software, and network troubleshooting |
-| Localization | Persian-friendly software and user experiences |
+**My favorite kind of project?** Something that turns a real problem into a simple, useful tool.
 
-## Technologies & tools
+### 🔥 Things I enjoy building
+
+- 🤖 **AI & automation** — smarter workflows and less repetitive work.
+- 🛠️ **Windows tools** — diagnostics, recovery and practical PowerShell utilities.
+- 📱 **Android apps** — small ideas that make everyday life easier.
+- 🔧 **IT troubleshooting** — finding the root cause, not just hiding the error.
+- 🌱 **Persian localization** — making technology more accessible to Persian speakers.
+
+## 🎨 My toolbox
 
 <p>
-  <img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white">
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
-  <img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black">
-  <img alt="Windows" src="https://img.shields.io/badge/Windows-0078D4?style=flat-square">
-  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white">
+  <img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-9C3C50?style=for-the-badge&logo=powershell&logoColor=white">
+  <img alt="Python" src="https://img.shields.io/badge/Python-F6BC65?style=for-the-badge&logo=python&logoColor=542737">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-FFD88C?style=for-the-badge&logo=javascript&logoColor=542737">
+  <img alt="Android" src="https://img.shields.io/badge/Android-F08A62?style=for-the-badge&logo=android&logoColor=542737">
+  <img alt="Windows" src="https://img.shields.io/badge/Windows-B9433D?style=for-the-badge&logoColor=white">
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-583044?style=for-the-badge&logo=github&logoColor=white">
 </p>
 
-## Featured public project
+## ✨ A project to explore
 
-### [ravan-ai](https://github.com/AghaJ0n/ravan-ai)
+### [🌻 ravan-ai](https://github.com/AghaJ0n/ravan-ai)
 
-A Persian AI workspace for building role-based prompts and workflows for AI assistants.
+A Persian AI workspace for role-based prompts and workflows. A little corner for making AI assistants more practical and approachable.
 
-[![Repository stars](https://img.shields.io/github/stars/AghaJ0n/ravan-ai?style=flat-square&label=Stars)](https://github.com/AghaJ0n/ravan-ai/stargazers)
-[![Last commit](https://img.shields.io/github/last-commit/AghaJ0n/ravan-ai?style=flat-square&label=Last%20commit)](https://github.com/AghaJ0n/ravan-ai/commits)
-
-## GitHub activity
-
-[View my contributions and achievements on GitHub](https://github.com/AghaJ0n).
+[![Explore ravan-ai](https://img.shields.io/badge/Explore_repository-C54B39?style=flat-square&logo=github&logoColor=white)](https://github.com/AghaJ0n/ravan-ai)
+[![Stars](https://img.shields.io/github/stars/AghaJ0n/ravan-ai?style=flat-square&color=F6BC65)](https://github.com/AghaJ0n/ravan-ai/stargazers)
+[![Last commit](https://img.shields.io/github/last-commit/AghaJ0n/ravan-ai?style=flat-square&color=E77C55)](https://github.com/AghaJ0n/ravan-ai/commits)
 
 ---
 
 <div dir="rtl" align="right">
-
-<h2>درباره من</h2>
-
-<p>من آقاجون هستم؛ علاقه‌مند به توسعه نرم‌افزار، هوش مصنوعی و ساخت ابزارهای کاربردی. تمرکز من بر ساده‌سازی کارهای روزمره، اتوماسیون، عیب‌یابی سیستم‌ها و توسعه ابزارهای ویندوز و اندروید است.</p>
-
-<p><strong>حوزه‌های فعالیت:</strong> هوش مصنوعی، برنامه‌نویسی، اتوماسیون، تعمیر و عیب‌یابی کامپیوتر و فارسی‌سازی نرم‌افزار.</p>
-
-<p><strong>هدف:</strong> ساخت راهکارهای ساده، کاربردی و قابل استفاده برای نیازهای واقعی.</p>
-
+<h2>🌻 سلام، من آقاجونم!</h2>
+<p>از پیدا کردن راه‌حل برای مشکلات واقعی لذت می‌برم؛ از یک اسکریپت کوچک برای ویندوز گرفته تا ساخت برنامه‌های اندرویدی، عیب‌یابی کامپیوتر و ابزارهای هوش مصنوعی.</p>
+<p>دوست دارم کارهای پیچیده را ساده‌تر کنم، از تجربه‌های جدید یاد بگیرم و چیزی بسازم که واقعاً به کار آدم‌ها بیاید.</p>
+<h3>💡 نگاه من به تکنولوژی</h3>
+<p>بهترین ابزار لزوماً پیچیده‌ترین ابزار نیست؛ گاهی یک راه‌حل کوچک و درست، از صدها خط کد ارزشمندتر است.</p>
 </div>
 
 ---
 
-<p align="center"><strong>AghaJ0n | MRR</strong></p>
-<p align="center">Build useful tools. Keep learning. Solve real problems.</p>
+<p align="center">🧡 <strong>Stay curious. Build with purpose. Keep learning.</strong></p>
+<p align="center"><img alt="AghaJ0n | MRR" src="https://img.shields.io/badge/AghaJ0n%20%7C%20MRR-9B3444?style=for-the-badge&labelColor=F6BC65"></p>
