@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/warm-banner.svg" alt="AghaJ0n | MRR — Curiosity. Code. Real-world solutions." width="100%">
+  <img src="./assets/warm-banner-motion.svg" alt="AghaJ0n | MRR — Curiosity. Code. Real-world solutions." width="100%">
 </p>
 
 <h3 align="center">👋 Hey, I'm AghaJ0n — welcome to my corner of GitHub!</h3>
@@ -36,7 +36,7 @@ I'm an independent developer who enjoys figuring out how things work — and mak
 
 ## ✨ Projects to explore
 
-### [🌻 ravan-ai](https://github.com/AghaJ0n/ravan-ai)
+<a href="https://github.com/AghaJ0n/ravan-ai"><img src="./assets/project-ravan.svg" alt="ravan-ai — Persian AI workflows" width="100%"></a>
 
 A Persian AI workspace for role-based prompts and workflows. A little corner for making AI assistants more practical and approachable.
 
@@ -44,11 +44,26 @@ A Persian AI workspace for role-based prompts and workflows. A little corner for
 [![Stars](https://img.shields.io/github/stars/AghaJ0n/ravan-ai?style=flat-square&color=F6BC65)](https://github.com/AghaJ0n/ravan-ai/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/AghaJ0n/ravan-ai?style=flat-square&color=E77C55)](https://github.com/AghaJ0n/ravan-ai/commits)
 
-### [📦 DrAsnad-Updates](https://github.com/AghaJ0n/DrAsnad-Updates)
+<a href="https://github.com/AghaJ0n/DrAsnad-Updates"><img src="./assets/project-drasnad.svg" alt="DrAsnad-Updates — software updates repository" width="100%"></a>
 
 A dedicated repository for DrAsnad software updates.
 
 [![Explore DrAsnad](https://img.shields.io/badge/Explore_repository-C54B39?style=flat-square&logo=github&logoColor=white)](https://github.com/AghaJ0n/DrAsnad-Updates)
+
+## 📈 A little progress, every day
+
+<p align="center">
+  <img src="./assets/public-activity.svg" alt="Public GitHub events over the last 14 days" width="100%">
+</p>
+
+<sub>Automatically refreshed daily from public GitHub data. Counts are API events, not total contributions; the profile repository is excluded.</sub>
+
+### 🌱 Recently updated public projects
+
+<!-- MRR:RECENT:START -->
+- [ravan-ai](https://github.com/AghaJ0n/ravan-ai)
+- [DrAsnad-Updates](https://github.com/AghaJ0n/DrAsnad-Updates)
+<!-- MRR:RECENT:END -->
 
 ## 🧭 From problem to solution
 
