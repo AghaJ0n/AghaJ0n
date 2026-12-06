@@ -52,7 +52,7 @@ I'm an independent developer who enjoys figuring out how things work — and mak
 
 <a href="https://github.com/AghaJ0n/MobileConnector"><img src="./assets/project-mobileconnector.svg" alt="MobileConnector — mirror and control Android from Windows over USB or Wi-Fi" width="100%"></a>
 
-A Windows application for connecting, mirroring and controlling Android devices using ADB and scrcpy, with wireless pairing, reconnect, display settings and portable builds.
+**[MobileConnector — Smart Connect](https://github.com/AghaJ0n/MobileConnector)** by AghaJ0n | MRR — an Android screen mirroring and control application for Windows, using ADB and scrcpy over USB or Wi-Fi, with wireless pairing, reconnect, display settings and portable builds.
 
 [![Explore MobileConnector](https://img.shields.io/badge/Explore_repository-C54B39?style=flat-square&logo=github&logoColor=white)](https://github.com/AghaJ0n/MobileConnector)
 [![Releases](https://img.shields.io/github/v/release/AghaJ0n/MobileConnector?style=flat-square&color=F6BC65)](https://github.com/AghaJ0n/MobileConnector/releases)
