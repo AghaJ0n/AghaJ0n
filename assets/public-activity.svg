@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="438" viewBox="0 0 1000 438" role="img" aria-labelledby="title desc">
 <title id="title">Public GitHub activity</title>
 <desc id="desc">0 public events returned by the API in the last 14 UTC days; profile repository excluded.</desc>
 <style>.panel{fill:#fff6e9;stroke:#e9c9ae}.head{fill:#57263b}.body{fill:#694653}.grid{stroke:#d9b8a7}.zero{fill:#e2cfc0}@media(prefers-color-scheme:dark){.panel{fill:#281e29;stroke:#754354}.head{fill:#ffe6b3}.body{fill:#f1d8ce}.grid{stroke:#754354}.zero{fill:#654553}}</style>
 <defs><linearGradient id="warm" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#F6BC65"/><stop offset="1" stop-color="#C54B39"/></linearGradient></defs>
-<rect class="panel" x="1" y="1" width="998" height="268" rx="20" stroke-width="2"/>
+<rect class="panel" x="1" y="1" width="998" height="436" rx="20" stroke-width="2"/>
 <g font-family="Arial, Helvetica, sans-serif">
 <text class="head" x="35" y="39" font-size="26" font-weight="700">Public activity / 14 days</text>
 <text class="head" x="965" y="39" text-anchor="end" font-size="26" font-weight="700">0 events</text>
@@ -36,4 +36,41 @@
 <text class="body" x="858" y="218" font-size="14" text-anchor="middle">05</text>
 <rect x="901" y="192" width="46" height="4" rx="5" class="zero"><title>2026-12-06: 0 public events</title></rect>
 <text class="body" x="924" y="218" font-size="14" text-anchor="middle">06</text>
-<text class="body" x="35" y="250" font-size="15">23 Nov - 06 Dec 2026 UTC | API events, not contribution totals | profile excluded</text></g></svg>
+<text class="body" x="35" y="250" font-size="15">23 Nov - 06 Dec 2026 UTC | API events, not contribution totals | profile excluded</text></g>
+<g font-family="Arial, Helvetica, sans-serif">
+<text class="head" x="35" y="289" font-size="21" font-weight="700">MRR activity trail</text>
+<text class="body" x="965" y="289" font-size="15" text-anchor="end">Public events only</text>
+<rect x="55" y="304" width="96" height="40" rx="8" class="zero"><title>2026-11-23: 0 public events</title></rect>
+<text x="103" y="329" font-size="15" text-anchor="middle" class="body">23 / 0</text>
+<rect x="185" y="304" width="96" height="40" rx="8" class="zero"><title>2026-11-24: 0 public events</title></rect>
+<text x="233" y="329" font-size="15" text-anchor="middle" class="body">24 / 0</text>
+<rect x="315" y="304" width="96" height="40" rx="8" class="zero"><title>2026-11-25: 0 public events</title></rect>
+<text x="363" y="329" font-size="15" text-anchor="middle" class="body">25 / 0</text>
+<rect x="445" y="304" width="96" height="40" rx="8" class="zero"><title>2026-11-26: 0 public events</title></rect>
+<text x="493" y="329" font-size="15" text-anchor="middle" class="body">26 / 0</text>
+<rect x="575" y="304" width="96" height="40" rx="8" class="zero"><title>2026-11-27: 0 public events</title></rect>
+<text x="623" y="329" font-size="15" text-anchor="middle" class="body">27 / 0</text>
+<rect x="705" y="304" width="96" height="40" rx="8" class="zero"><title>2026-11-28: 0 public events</title></rect>
+<text x="753" y="329" font-size="15" text-anchor="middle" class="body">28 / 0</text>
+<rect x="835" y="304" width="96" height="40" rx="8" class="zero"><title>2026-11-29: 0 public events</title></rect>
+<text x="883" y="329" font-size="15" text-anchor="middle" class="body">29 / 0</text>
+<rect x="835" y="354" width="96" height="40" rx="8" class="zero"><title>2026-11-30: 0 public events</title></rect>
+<text x="883" y="379" font-size="15" text-anchor="middle" class="body">30 / 0</text>
+<rect x="705" y="354" width="96" height="40" rx="8" class="zero"><title>2026-12-01: 0 public events</title></rect>
+<text x="753" y="379" font-size="15" text-anchor="middle" class="body">01 / 0</text>
+<rect x="575" y="354" width="96" height="40" rx="8" class="zero"><title>2026-12-02: 0 public events</title></rect>
+<text x="623" y="379" font-size="15" text-anchor="middle" class="body">02 / 0</text>
+<rect x="445" y="354" width="96" height="40" rx="8" class="zero"><title>2026-12-03: 0 public events</title></rect>
+<text x="493" y="379" font-size="15" text-anchor="middle" class="body">03 / 0</text>
+<rect x="315" y="354" width="96" height="40" rx="8" class="zero"><title>2026-12-04: 0 public events</title></rect>
+<text x="363" y="379" font-size="15" text-anchor="middle" class="body">04 / 0</text>
+<rect x="185" y="354" width="96" height="40" rx="8" class="zero"><title>2026-12-05: 0 public events</title></rect>
+<text x="233" y="379" font-size="15" text-anchor="middle" class="body">05 / 0</text>
+<rect x="55" y="354" width="96" height="40" rx="8" class="zero"><title>2026-12-06: 0 public events</title></rect>
+<text x="103" y="379" font-size="15" text-anchor="middle" class="body">06 / 0</text>
+<style>@media(prefers-reduced-motion:reduce){.mrr-trail-motion{display:none}}</style>
+<g class="mrr-trail-motion" pointer-events="none">
+<g><circle cx="-24" cy="0" r="5" fill="#F4773D" stroke="#37182C" stroke-width="1"/><circle cx="-13" cy="0" r="6" fill="#F6BC65" stroke="#37182C" stroke-width="1"/><circle cx="0" cy="0" r="8" fill="#FFE7A0" stroke="#37182C" stroke-width="2"/><circle cx="3" cy="-2" r="1.5" fill="#37182C"/>
+<animateMotion path="M103 324 L233 324 L363 324 L493 324 L623 324 L753 324 L883 324 L883 374 L753 374 L623 374 L493 374 L363 374 L233 374 L103 374" dur="16s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyPoints="0;1;0" keyTimes="0;.5;1"/></g></g>
+<text class="body" x="35" y="418" font-size="14">Day / event count • animated trail is decorative, not extra activity</text></g>
+</svg>
