@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title desc">
+<title id="title">AghaJ0n — MRR</title><desc id="desc">Warm sunset colors, a rising sun and flowing circuit lines.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#37182C"/><stop offset=".55" stop-color="#9B3444"/><stop offset="1" stop-color="#F4773D"/></linearGradient>
+<linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#FFE7A0"/><stop offset="1" stop-color="#FF9D43"/></linearGradient>
+<linearGradient id="wave" x1="0" x2="1" y1="0" y2=".8"><stop stop-color="#F77849"/><stop offset="1" stop-color="#FFD27A"/></linearGradient>
+<clipPath id="clip"><rect width="1000" height="300" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1000" height="300" fill="url(#bg)"/>
+<circle cx="826" cy="135" r="132" fill="none" stroke="#FFD6A0" stroke-opacity=".20"/>
+<circle cx="826" cy="135" r="108" fill="none" stroke="#FFD6A0" stroke-opacity=".30"/>
+<circle cx="826" cy="135" r="82" fill="url(#sun)"/>
+<path d="M744 142H908 M752 162H900 M763 181H889 M785 200H867" stroke="#A54145" stroke-width="5" opacity=".8"/>
+<path d="M0 245C180 205 305 319 524 264S790 198 1000 248V300H0Z" fill="#6C263C" opacity=".9"/>
+<path d="M0 275C215 220 315 328 560 281S824 233 1000 270V300H0Z" fill="url(#wave)"/>
+<g fill="none" stroke="#FFCF8A" stroke-width="1.5" opacity=".47"><path d="M614 42h47l27 27h48M638 98h35l27-27M927 45h28l26 26h19M955 127h45M915 222h34l22-22h29"/><circle cx="614" cy="42" r="4"/><circle cx="638" cy="98" r="4"/><circle cx="927" cy="45" r="4"/><circle cx="915" cy="222" r="4"/></g>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="54" y="37" width="111" height="29" rx="14.5" fill="#FFD38B"/>
+<text x="109.5" y="56" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="3" fill="#5A2736">M R R</text>
+<text x="51" y="136" fill="#FFF6E6" font-size="68" font-weight="700" letter-spacing="-2">AghaJ0n</text>
+<text x="55" y="177" fill="#FFE0A6" font-size="23" font-weight="700">Curiosity. Code. Real-world solutions.</text>
+<text x="56" y="212" fill="#FFF0DF" font-size="16" letter-spacing="1">AI / AUTOMATION / TOOLS / TROUBLESHOOTING</text>
+</g>
+<g fill="#FFDC9D"><circle cx="730" cy="35" r="2"/><circle cx="920" cy="83" r="3"/><circle cx="952" cy="178" r="2"/><path d="M704 165v14m-7-7h14M944 18v12m-6-6h12" stroke="#FFDC9D" stroke-width="1.6"/></g>
+</g></svg>
