@@ -26,15 +26,17 @@ I'm an independent developer who enjoys figuring out how things work — and mak
 ## 🎨 My toolbox
 
 <p>
-  <img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-9C3C50?style=for-the-badge&logo=powershell&logoColor=white">
-  <img alt="Python" src="https://img.shields.io/badge/Python-F6BC65?style=for-the-badge&logo=python&logoColor=542737">
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-FFD88C?style=for-the-badge&logo=javascript&logoColor=542737">
-  <img alt="C#" src="https://img.shields.io/badge/C%23-9B3444?style=for-the-badge&logo=dotnet&logoColor=white">
-  <img alt=".NET" src="https://img.shields.io/badge/.NET-F6BC65?style=for-the-badge&logo=dotnet&logoColor=542737">
-  <img alt="Android" src="https://img.shields.io/badge/Android-F08A62?style=for-the-badge&logo=android&logoColor=542737">
-  <img alt="Windows" src="https://img.shields.io/badge/Windows-B9433D?style=for-the-badge&logoColor=white">
-  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-583044?style=for-the-badge&logo=github&logoColor=white">
+  <a href="https://learn.microsoft.com/powershell/" title="PowerShell documentation"><img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-9C3C50?style=for-the-badge&logo=powershell&logoColor=white"></a>
+  <a href="https://docs.python.org/3/" title="Python documentation"><img alt="Python" src="https://img.shields.io/badge/Python-F6BC65?style=for-the-badge&logo=python&logoColor=542737"></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript documentation"><img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-FFD88C?style=for-the-badge&logo=javascript&logoColor=542737"></a>
+  <a href="https://learn.microsoft.com/dotnet/csharp/" title="C# documentation"><img alt="C#" src="https://img.shields.io/badge/C%23-9B3444?style=for-the-badge&logo=dotnet&logoColor=white"></a>
+  <a href="https://learn.microsoft.com/dotnet/" title=".NET documentation"><img alt=".NET" src="https://img.shields.io/badge/.NET-F6BC65?style=for-the-badge&logo=dotnet&logoColor=542737"></a>
+  <a href="https://developer.android.com/" title="Android documentation"><img alt="Android" src="https://img.shields.io/badge/Android-F08A62?style=for-the-badge&logo=android&logoColor=542737"></a>
+  <a href="https://learn.microsoft.com/windows/" title="Windows documentation"><img alt="Windows" src="https://img.shields.io/badge/Windows-B9433D?style=for-the-badge&logoColor=white"></a>
+  <a href="https://docs.github.com/" title="GitHub documentation"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-583044?style=for-the-badge&logo=github&logoColor=white"></a>
 </p>
+
+<sub>Click any tool to explore its official documentation.</sub>
 
 ## ✨ Projects to explore
 
