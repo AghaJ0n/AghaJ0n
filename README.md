@@ -169,7 +169,7 @@ Practical notes, commands and troubleshooting guides.
 <h2>🔥 مسیر کاری من</h2>
 <h3>اول مسئله را می‌فهمم، بعد راه‌حل می‌سازم، آزمایش می‌کنم و از نتیجه یاد می‌گیرم. برای من هر مشکل، فرصتی برای یادگیری و ساختن یک ابزار بهتر است.</h3>
 <h2>📚 مرکز دانش و دانلود</h2>
-<h3><a href="https://github.com/AghaJ0n/AghaJ0n/tree/main/knowledge">راهنماها و ترفندهای کاربردی</a> · <a href="#user-content-mrr-downloads">دریافت نرم‌افزارها</a> · <a href="#user-content-mrr-feedback">گزارش ایراد و پیشنهاد قابلیت</a></h3>
+<h3><a href="https://github.com/AghaJ0n/AghaJ0n/tree/main/knowledge">راهنماها و ترفندهای کاربردی</a> · <a href="#user-content-mrr-downloads">دریافت نرم‌افزارها</a> · <a href="https://github.com/AghaJ0n/MobileConnector/issues">گزارش ایراد و پیشنهاد قابلیت (MobileConnector)</a> · <a href="https://github.com/AghaJ0n/ravan-ai/issues">بازخورد پروژه روان</a></h3>
 <h2>💡 نگاه من به تکنولوژی</h2>
 <h3>بهترین ابزار لزوماً پیچیده‌ترین ابزار نیست؛ گاهی یک راه‌حل کوچک و درست، از صدها خط کد ارزشمندتر است.</h3>
 </div>
