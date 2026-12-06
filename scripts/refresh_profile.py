@@ -50,12 +50,12 @@ def render_activity(events, today):
             counts[day] += 1
     total = sum(counts.values())
     top = max(1, max(counts.values(), default=0))
-    parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="438" viewBox="0 0 1000 438" role="img" aria-labelledby="title desc">',
+    parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="482" viewBox="0 0 1000 482" role="img" aria-labelledby="title desc">',
              '<title id="title">Public GitHub activity</title>',
              f'<desc id="desc">{total} public events returned by the API in the last 14 UTC days; profile repository excluded.</desc>',
              '<style>.panel{fill:#fff6e9;stroke:#e9c9ae}.head{fill:#57263b}.body{fill:#694653}.grid{stroke:#d9b8a7}.zero{fill:#e2cfc0}@media(prefers-color-scheme:dark){.panel{fill:#281e29;stroke:#754354}.head{fill:#ffe6b3}.body{fill:#f1d8ce}.grid{stroke:#754354}.zero{fill:#654553}}</style>',
              '<defs><linearGradient id="warm" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#F6BC65"/><stop offset="1" stop-color="#C54B39"/></linearGradient></defs>',
-             '<rect class="panel" x="1" y="1" width="998" height="436" rx="20" stroke-width="2"/>',
+             '<rect class="panel" x="1" y="1" width="998" height="480" rx="20" stroke-width="2"/>',
              '<g font-family="Arial, Helvetica, sans-serif">',
              '<text class="head" x="35" y="39" font-size="26" font-weight="700">Public activity / 14 days</text>',
              f'<text class="head" x="965" y="39" text-anchor="end" font-size="26" font-weight="700">{total} events</text>',
@@ -150,28 +150,45 @@ def update_block(content, name, value):
     return before + start + "\n" + value + "\n" + end + after
 
 def activity_trail(days, counts):
+    total = sum(counts[d] for d in days)
+    mood = "Quiet mode" if total == 0 else ("Warming up" if total < 5 else "Active trail")
+    scale = 1 if total < 5 else 1.12
+    duration = 20 if total == 0 else (18 if total < 5 else 15)
     parts = ['<g font-family="Arial, Helvetica, sans-serif">',
-             '<text class="head" x="35" y="289" font-size="21" font-weight="700">MRR activity trail</text>',
-             '<text class="body" x="965" y="289" font-size="15" text-anchor="end">Public events only</text>']
-    coords = []
+             '<text class="head" x="35" y="289" font-size="24" font-weight="700">AghaTrail</text>',
+             f'<text class="body" x="965" y="289" font-size="17" text-anchor="end">{mood} | {total} public events</text>']
     peak = max(1, max((counts[d] for d in days), default=0))
     for i, day in enumerate(days):
         row, col = divmod(i, 7)
         if row:
             col = 6 - col
-        x, y = 55 + col * 130, 304 + row * 50
-        coords.append((x + 48, y + 20))
+        x, y = 55 + col * 130, 328 + row * 68
         n = counts[day]
         fill = 'class="zero"' if not n else f'fill="{("#F6BC65" if n / peak < .5 else "#C54B39")}"'
         parts.append(f'<rect x="{x}" y="{y}" width="96" height="40" rx="8" {fill}><title>{day.isoformat()}: {n} public events</title></rect>')
         text_fill = 'class="body"' if not n else ('fill="#37182C"' if n / peak < .5 else 'fill="#FFFFFF"')
         parts.append(f'<text x="{x+48}" y="{y+25}" font-size="15" text-anchor="middle" {text_fill}>{day:%d} / {n}</text>')
-    route = "M" + " L".join(f"{x} {y}" for x, y in coords)
-    parts.append('<style>@media(prefers-reduced-motion:reduce){.mrr-trail-motion{display:none}}</style>')
-    parts.append('<g class="mrr-trail-motion" pointer-events="none">')
-    parts.append('<g><circle cx="-24" cy="0" r="5" fill="#F4773D" stroke="#37182C" stroke-width="1"/><circle cx="-13" cy="0" r="6" fill="#F6BC65" stroke="#37182C" stroke-width="1"/><circle cx="0" cy="0" r="8" fill="#FFE7A0" stroke="#37182C" stroke-width="2"/><circle cx="3" cy="-2" r="1.5" fill="#37182C"/>')
-    parts.append(f'<animateMotion path="{route}" dur="16s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyPoints="0;1;0" keyTimes="0;.5;1"/></g></g>')
-    parts.append('<text class="body" x="35" y="418" font-size="14">Day / event count • animated trail is decorative, not extra activity</text></g>')
+    route = "M103 316 H883 Q912 316 912 344 V356 Q912 384 883 384 H103 Q74 384 74 356 V344 Q74 316 103 316 Z"
+    parts.append('<defs><linearGradient id="aghaBody" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#FFE7A0"/><stop offset="1" stop-color="#F6A34B"/></linearGradient><linearGradient id="aghaHead" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#FFF1C2"/><stop offset="1" stop-color="#FFB64E"/></linearGradient></defs>')
+    parts.append(f'<path d="{route}" fill="none" stroke="#E4A36B" stroke-width="2" stroke-dasharray="3 7" opacity=".45"/>')
+    parts.append('<style>.agha-still{display:none}@media(prefers-reduced-motion:reduce){.agha-moving{display:none}.agha-still{display:inline}}</style>')
+    head = ('<circle r="16" fill="url(#aghaHead)" stroke="#783844" stroke-width="1.7"/>'
+            '<path d="M-5 -14 Q-9 -21 -13 -18 M5 -14 Q9 -21 13 -18" fill="none" stroke="#783844" stroke-width="1.7" stroke-linecap="round"/>'
+            '<circle cx="-13" cy="-18" r="2.5" fill="#F6BC65"/><circle cx="13" cy="-18" r="2.5" fill="#F6BC65"/>'
+            '<ellipse cx="-5.5" cy="-3" rx="2.7" ry="3.5" fill="#482438"/><ellipse cx="5.5" cy="-3" rx="2.7" ry="3.5" fill="#482438"/>'
+            '<circle cx="-6" cy="-4" r=".9" fill="#FFF6E6"/><circle cx="5" cy="-4" r=".9" fill="#FFF6E6"/>'
+            '<ellipse cx="-10" cy="4" rx="3.1" ry="2" fill="#EF795D" opacity=".8"/><ellipse cx="10" cy="4" rx="3.1" ry="2" fill="#EF795D" opacity=".8"/>'
+            '<path d="M-4 5 Q0 10 4 5" fill="none" stroke="#783844" stroke-width="1.7" stroke-linecap="round"/>')
+    if total >= 5:
+        head = '<circle r="21" fill="none" stroke="#F6BC65" stroke-width="2" opacity=".65"/>' + head
+    parts.append('<g class="agha-moving" pointer-events="none">')
+    # Each segment follows the same closed path with a time offset.
+    for i, radius in enumerate((6, 8, 10, 12)):
+        delay = (i + 1) * duration / 110
+        parts.append(f'<g><circle r="{radius}" fill="url(#aghaBody)" stroke="#783844" stroke-width="1.4"/><circle cx="-2" cy="-3" r="2" fill="#FFF1C2" opacity=".7"/><animateMotion path="{route}" dur="{duration}s" begin="-{delay:.3f}s" repeatCount="indefinite" calcMode="paced"/></g>')
+    parts.append(f'<g><g transform="scale({scale})">{head}<animateTransform attributeName="transform" type="translate" values="0 0;0 -2;0 0" dur="1.4s" repeatCount="indefinite" additive="sum"/></g><animateMotion path="{route}" dur="{duration}s" begin="-{5 * duration / 110:.3f}s" repeatCount="indefinite" calcMode="paced"/></g></g>')
+    parts.append(f'<g class="agha-still" transform="translate(200 316)" pointer-events="none"><circle cx="-42" r="6" fill="url(#aghaBody)"/><circle cx="-30" r="8" fill="url(#aghaBody)"/><circle cx="-16" r="10" fill="url(#aghaBody)"/>{head}</g>')
+    parts.append('<text class="body" x="35" y="462" font-size="14">Day / event count | AghaTrail is a decorative mascot, not extra activity</text></g>')
     return "\n".join(parts)
 
 def main():
