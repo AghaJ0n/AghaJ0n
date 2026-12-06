@@ -34,7 +34,7 @@ I'm an independent developer who enjoys figuring out how things work — and mak
   <img alt="GitHub" src="https://img.shields.io/badge/GitHub-583044?style=for-the-badge&logo=github&logoColor=white">
 </p>
 
-## ✨ A project to explore
+## ✨ Projects to explore
 
 ### [🌻 ravan-ai](https://github.com/AghaJ0n/ravan-ai)
 
@@ -44,17 +44,36 @@ A Persian AI workspace for role-based prompts and workflows. A little corner for
 [![Stars](https://img.shields.io/github/stars/AghaJ0n/ravan-ai?style=flat-square&color=F6BC65)](https://github.com/AghaJ0n/ravan-ai/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/AghaJ0n/ravan-ai?style=flat-square&color=E77C55)](https://github.com/AghaJ0n/ravan-ai/commits)
 
+### [📦 DrAsnad-Updates](https://github.com/AghaJ0n/DrAsnad-Updates)
+
+A dedicated repository for DrAsnad software updates.
+
+[![Explore DrAsnad](https://img.shields.io/badge/Explore_repository-C54B39?style=flat-square&logo=github&logoColor=white)](https://github.com/AghaJ0n/DrAsnad-Updates)
+
+## 🧭 From problem to solution
+
+<p align="center">
+  <img alt="01 Understand" src="https://img.shields.io/badge/01-Understand-9B3444?style=for-the-badge&labelColor=37182C">
+  <img alt="02 Build" src="https://img.shields.io/badge/02-Build-C54B39?style=for-the-badge&labelColor=37182C">
+  <img alt="03 Test" src="https://img.shields.io/badge/03-Test-F4773D?style=for-the-badge&labelColor=37182C">
+  <img alt="04 Improve" src="https://img.shields.io/badge/04-Improve-F6BC65?style=for-the-badge&labelColor=37182C">
+</p>
+
+> Understand the problem first. Build the simplest useful solution, test it, and keep improving.
+
 ---
 
 <div dir="rtl" align="right">
 <h2>🌻 سلام، من آقاجونم!</h2>
 <h3>از پیدا کردن راه‌حل برای مشکلات واقعی لذت می‌برم؛ از یک اسکریپت کوچک برای ویندوز گرفته تا ساخت برنامه‌های اندرویدی، عیب‌یابی کامپیوتر و ابزارهای هوش مصنوعی.</h3>
 <h3>دوست دارم کارهای پیچیده را ساده‌تر کنم، از تجربه‌های جدید یاد بگیرم و چیزی بسازم که واقعاً به کار آدم‌ها بیاید.</h3>
+<h2>🔥 مسیر کاری من</h2>
+<h3>اول مسئله را می‌فهمم، بعد راه‌حل می‌سازم، آزمایش می‌کنم و از نتیجه یاد می‌گیرم. برای من هر مشکل، فرصتی برای یادگیری و ساختن یک ابزار بهتر است.</h3>
 <h2>💡 نگاه من به تکنولوژی</h2>
 <h3>بهترین ابزار لزوماً پیچیده‌ترین ابزار نیست؛ گاهی یک راه‌حل کوچک و درست، از صدها خط کد ارزشمندتر است.</h3>
 </div>
 
 ---
 
-<p align="center">🧡 <strong>Stay curious. Build with purpose. Keep learning.</strong></p>
-<p align="center"><img alt="AghaJ0n | MRR" src="https://img.shields.io/badge/AghaJ0n%20%7C%20MRR-9B3444?style=for-the-badge&labelColor=F6BC65"></p>
+<p align="center"><strong>🧡 Thanks for stopping by!</strong></p>
+<p align="center"><img src="./assets/warm-signature.svg" width="100%" alt="AghaJ0n / MRR — Stay curious. Build with purpose."></p>
