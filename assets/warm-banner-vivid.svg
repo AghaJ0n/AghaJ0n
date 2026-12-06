@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title desc">
+<title id="title">AghaJ0n — MRR</title>
+<desc id="desc">An animated golden sun rises and sets over flowing waves. Warm sky colors and electronic light pulses change gently.</desc>
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#37182C"/><stop offset=".55" stop-color="#9B3444"/><stop offset="1" stop-color="#F4773D"/></linearGradient>
+  <linearGradient id="dawn" x1="0" y1="0" x2="1" y2=".6"><stop stop-color="#582135"/><stop offset=".52" stop-color="#CF4B42"/><stop offset="1" stop-color="#FFB45D"/></linearGradient>
+  <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#FFF1AE"/><stop offset="1" stop-color="#FF9D43"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#FFE7A0" stop-opacity=".48"/><stop offset=".55" stop-color="#FFC167" stop-opacity=".22"/><stop offset="1" stop-color="#FFAB57" stop-opacity="0"/></radialGradient>
+  <linearGradient id="wave" x1="0" y1="0" x2="1" y2=".8"><stop stop-color="#F77849"/><stop offset="1" stop-color="#FFD27A"/></linearGradient>
+  <clipPath id="frame"><rect width="1000" height="300" rx="22"/></clipPath>
+</defs>
+<style>
+@keyframes rise { 0%,100% { transform:translateY(25px); } 50% { transform:translateY(-28px); } }
+@keyframes sky-cycle { 0%,100% { opacity:0; } 50% { opacity:.9; } }
+@keyframes glow-cycle { 0%,100% { opacity:.42; } 50% { opacity:1; } }
+@keyframes swell-back { 0%,100% { transform:translate(-28px,6px); } 50% { transform:translate(28px,-7px); } }
+@keyframes swell-front { 0%,100% { transform:translate(24px,4px); } 50% { transform:translate(-24px,-5px); } }
+@keyframes pulse { from { stroke-dashoffset:0; } to { stroke-dashoffset:-120; } }
+@keyframes sparkle { 0%,100% { opacity:.3; } 50% { opacity:1; } }
+@keyframes name-glow { 0%,100% { fill:#FFF6E6; } 50% { fill:#FFE09A; } }
+.sun-orbit { animation:rise 8s ease-in-out infinite; }
+.sky-light { animation:sky-cycle 8s ease-in-out infinite; }
+.halo { animation:glow-cycle 8s ease-in-out infinite; }
+.wave-back { animation:swell-back 7s ease-in-out infinite; }
+.wave-front { animation:swell-front 5s ease-in-out infinite; }
+.signal { stroke-dasharray:20 100; animation:pulse 2.4s linear infinite; }
+.star-a { animation:sparkle 2.8s ease-in-out infinite; }
+.star-b { animation:sparkle 3.6s ease-in-out -1.6s infinite; }
+.name { animation:name-glow 8s ease-in-out infinite; }
+@media(prefers-reduced-motion:reduce) { .sun-orbit,.sky-light,.halo,.wave-back,.wave-front,.signal,.star-a,.star-b,.name { animation:none; } .sky-light{opacity:0} }
+</style>
+<g clip-path="url(#frame)">
+  <rect width="1000" height="300" fill="url(#sky)"/>
+  <rect class="sky-light" width="1000" height="300" fill="url(#dawn)" opacity="0"/>
+  <g class="sun-orbit">
+    <g class="halo"><circle cx="826" cy="135" r="152" fill="url(#glow)"/><circle cx="826" cy="135" r="130" fill="none" stroke="#FFD6A0" stroke-opacity=".3"/><circle cx="826" cy="135" r="107" fill="none" stroke="#FFE4AE" stroke-opacity=".5"/></g>
+    <circle cx="826" cy="135" r="82" fill="url(#sun)"/>
+    <path d="M744 142H908 M752 162H900 M763 181H889 M785 200H867" stroke="#A54145" stroke-width="5" opacity=".8"/>
+  </g>
+  <g class="wave-back"><path d="M-100 244C100 192 306 309 524 258S790 190 1100 248V350H-100Z" fill="#6C263C" opacity=".93"/><path d="M-100 244C100 192 306 309 524 258S790 190 1100 248" fill="none" stroke="#F59B65" stroke-width="1.5" opacity=".65"/></g>
+  <g class="wave-front"><path d="M-100 275C215 220 315 328 560 281S824 233 1100 270V350H-100Z" fill="url(#wave)"/><path d="M-100 275C215 220 315 328 560 281S824 233 1100 270" fill="none" stroke="#FFE7A0" stroke-width="2" opacity=".7"/></g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#FFCF8A" stroke-width="1.6" opacity=".35"><path d="M614 42h47l27 27h48M638 98h35l27-27M927 45h28l26 26h19M955 127h45M915 222h34l22-22h29"/><circle cx="614" cy="42" r="4"/><circle cx="638" cy="98" r="4"/><circle cx="927" cy="45" r="4"/><circle cx="915" cy="222" r="4"/></g>
+    <path class="signal" d="M614 42h47l27 27h48M638 98h35l27-27M927 45h28l26 26h19M955 127h45M915 222h34l22-22h29" stroke="#FFF1AD" stroke-width="3.3" opacity=".95"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="54" y="37" width="111" height="29" rx="14.5" fill="#FFD38B"/>
+    <text x="109.5" y="56" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="3" fill="#5A2736">M R R</text>
+    <text class="name" x="51" y="136" fill="#FFF6E6" font-size="68" font-weight="700" letter-spacing="-2">AghaJ0n</text>
+    <text x="55" y="177" fill="#FFE0A6" font-size="23" font-weight="700">Curiosity. Code. Real-world solutions.</text>
+    <text x="56" y="212" fill="#FFF0DF" font-size="16" letter-spacing="1">AI / AUTOMATION / TOOLS / TROUBLESHOOTING</text>
+  </g>
+  <g fill="#FFECBA" stroke="#FFECBA" stroke-linecap="round"><g class="star-a"><circle cx="730" cy="35" r="2.8"/><circle cx="952" cy="178" r="3"/><path d="M704 161v20m-10-10h20" stroke-width="2.4"/></g><g class="star-b"><circle cx="920" cy="83" r="3.5"/><path d="M944 16v16m-8-8h16" stroke-width="2.2"/></g></g>
+</g></svg>
