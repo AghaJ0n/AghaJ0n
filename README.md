@@ -88,11 +88,11 @@ Get published software releases directly from GitHub.
 <!-- MRR:DOWNLOADS:START -->
 | Project | Latest stable release | Release asset downloads |
 | --- | --- | ---: |
-| [DrAsnad-Updates](https://github.com/AghaJ0n/DrAsnad-Updates/releases) | [v1.3.7](https://github.com/AghaJ0n/DrAsnad-Updates/releases/latest) | 13 |
+| [DrAsnad-Updates](https://github.com/AghaJ0n/DrAsnad-Updates/releases) | [v1.4.3](https://github.com/AghaJ0n/DrAsnad-Updates/releases/latest) | 41 |
 | [MobileConnector](https://github.com/AghaJ0n/MobileConnector/releases) | [v4.8.3](https://github.com/AghaJ0n/MobileConnector/releases/latest) | 18 |
 | [ravan-ai](https://github.com/AghaJ0n/ravan-ai/releases) | No stable release | 0 |
 
-**Downloads in reported releases:** 31 (up to 12 public projects, up to 200 releases per project; draft releases excluded).
+**Downloads in reported releases:** 59 (up to 12 public projects, up to 200 releases per project; draft releases excluded).
 <!-- MRR:DOWNLOADS:END -->
 
 <sub>Downloads count GitHub release assets, not repository clones. A project without a published release has no downloadable package listed here.</sub>
@@ -140,7 +140,7 @@ Practical notes, commands and troubleshooting guides.
 ### 🌱 Recently updated public projects
 
 <!-- MRR:RECENT:START -->
-- [DrAsnad-Updates](https://github.com/AghaJ0n/DrAsnad-Updates) — last push: 2026-12-07
+- [DrAsnad-Updates](https://github.com/AghaJ0n/DrAsnad-Updates) — last push: 2026-12-08
 - [MobileConnector](https://github.com/AghaJ0n/MobileConnector) — last push: 2026-12-06
 - [ravan-ai](https://github.com/AghaJ0n/ravan-ai) — last push: 2026-10-13
 <!-- MRR:RECENT:END -->
