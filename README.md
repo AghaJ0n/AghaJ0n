@@ -88,11 +88,11 @@ Get published software releases directly from GitHub.
 <!-- MRR:DOWNLOADS:START -->
 | Project | Latest stable release | Release asset downloads |
 | --- | --- | ---: |
-| [DrAsnad-Updates](https://github.com/AghaJ0n/DrAsnad-Updates/releases) | [v1.4.6](https://github.com/AghaJ0n/DrAsnad-Updates/releases/latest) | 55 |
+| [DrAsnad-Updates](https://github.com/AghaJ0n/DrAsnad-Updates/releases) | [v1.4.6](https://github.com/AghaJ0n/DrAsnad-Updates/releases/latest) | 59 |
 | [MobileConnector](https://github.com/AghaJ0n/MobileConnector/releases) | [v4.8.3](https://github.com/AghaJ0n/MobileConnector/releases/latest) | 18 |
 | [ravan-ai](https://github.com/AghaJ0n/ravan-ai/releases) | No stable release | 0 |
 
-**Downloads in reported releases:** 73 (up to 12 public projects, up to 200 releases per project; draft releases excluded).
+**Downloads in reported releases:** 77 (up to 12 public projects, up to 200 releases per project; draft releases excluded).
 <!-- MRR:DOWNLOADS:END -->
 
 <sub>Downloads count GitHub release assets, not repository clones. A project without a published release has no downloadable package listed here.</sub>
