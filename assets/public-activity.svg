@@ -8,67 +8,67 @@
 <text class="head" x="35" y="39" font-size="26" font-weight="700">Public activity / 14 days</text>
 <text class="head" x="965" y="39" text-anchor="end" font-size="26" font-weight="700">7 events</text>
 <path class="grid" d="M37 196H963" fill="none"/>
-<rect x="43" y="192" width="46" height="4" rx="5" class="zero"><title>2026-12-09: 0 public events</title></rect>
-<text class="body" x="66" y="218" font-size="14" text-anchor="middle">09</text>
-<rect x="109" y="192" width="46" height="4" rx="5" class="zero"><title>2026-12-10: 0 public events</title></rect>
-<text class="body" x="132" y="218" font-size="14" text-anchor="middle">10</text>
-<rect x="175" y="192" width="46" height="4" rx="5" class="zero"><title>2026-12-11: 0 public events</title></rect>
-<text class="body" x="198" y="218" font-size="14" text-anchor="middle">11</text>
-<rect x="241" y="192" width="46" height="4" rx="5" class="zero"><title>2026-12-12: 0 public events</title></rect>
-<text class="body" x="264" y="218" font-size="14" text-anchor="middle">12</text>
-<rect x="307" y="192" width="46" height="4" rx="5" class="zero"><title>2026-12-13: 0 public events</title></rect>
-<text class="body" x="330" y="218" font-size="14" text-anchor="middle">13</text>
-<rect x="373" y="192" width="46" height="4" rx="5" class="zero"><title>2026-12-14: 0 public events</title></rect>
-<text class="body" x="396" y="218" font-size="14" text-anchor="middle">14</text>
-<rect x="439" y="192" width="46" height="4" rx="5" class="zero"><title>2026-12-15: 0 public events</title></rect>
-<text class="body" x="462" y="218" font-size="14" text-anchor="middle">15</text>
-<rect x="505" y="192" width="46" height="4" rx="5" class="zero"><title>2026-12-16: 0 public events</title></rect>
-<text class="body" x="528" y="218" font-size="14" text-anchor="middle">16</text>
-<rect x="571" y="192" width="46" height="4" rx="5" class="zero"><title>2026-12-17: 0 public events</title></rect>
-<text class="body" x="594" y="218" font-size="14" text-anchor="middle">17</text>
-<rect x="637" y="192" width="46" height="4" rx="5" class="zero"><title>2026-12-18: 0 public events</title></rect>
-<text class="body" x="660" y="218" font-size="14" text-anchor="middle">18</text>
-<rect x="703" y="91" width="46" height="105" rx="5" fill="url(#warm)"><title>2026-12-19: 7 public events</title></rect>
-<text class="body" x="726" y="83" font-size="15" text-anchor="middle">7</text>
-<text class="body" x="726" y="218" font-size="14" text-anchor="middle">19</text>
-<rect x="769" y="192" width="46" height="4" rx="5" class="zero"><title>2026-12-20: 0 public events</title></rect>
-<text class="body" x="792" y="218" font-size="14" text-anchor="middle">20</text>
-<rect x="835" y="192" width="46" height="4" rx="5" class="zero"><title>2026-12-21: 0 public events</title></rect>
-<text class="body" x="858" y="218" font-size="14" text-anchor="middle">21</text>
-<rect x="901" y="192" width="46" height="4" rx="5" class="zero"><title>2026-12-22: 0 public events</title></rect>
-<text class="body" x="924" y="218" font-size="14" text-anchor="middle">22</text>
-<text class="body" x="35" y="250" font-size="15">09 Dec - 22 Dec 2026 UTC | API events, not contribution totals | profile excluded</text></g>
+<rect x="43" y="192" width="46" height="4" rx="5" class="zero"><title>2026-12-10: 0 public events</title></rect>
+<text class="body" x="66" y="218" font-size="14" text-anchor="middle">10</text>
+<rect x="109" y="192" width="46" height="4" rx="5" class="zero"><title>2026-12-11: 0 public events</title></rect>
+<text class="body" x="132" y="218" font-size="14" text-anchor="middle">11</text>
+<rect x="175" y="192" width="46" height="4" rx="5" class="zero"><title>2026-12-12: 0 public events</title></rect>
+<text class="body" x="198" y="218" font-size="14" text-anchor="middle">12</text>
+<rect x="241" y="192" width="46" height="4" rx="5" class="zero"><title>2026-12-13: 0 public events</title></rect>
+<text class="body" x="264" y="218" font-size="14" text-anchor="middle">13</text>
+<rect x="307" y="192" width="46" height="4" rx="5" class="zero"><title>2026-12-14: 0 public events</title></rect>
+<text class="body" x="330" y="218" font-size="14" text-anchor="middle">14</text>
+<rect x="373" y="192" width="46" height="4" rx="5" class="zero"><title>2026-12-15: 0 public events</title></rect>
+<text class="body" x="396" y="218" font-size="14" text-anchor="middle">15</text>
+<rect x="439" y="192" width="46" height="4" rx="5" class="zero"><title>2026-12-16: 0 public events</title></rect>
+<text class="body" x="462" y="218" font-size="14" text-anchor="middle">16</text>
+<rect x="505" y="192" width="46" height="4" rx="5" class="zero"><title>2026-12-17: 0 public events</title></rect>
+<text class="body" x="528" y="218" font-size="14" text-anchor="middle">17</text>
+<rect x="571" y="192" width="46" height="4" rx="5" class="zero"><title>2026-12-18: 0 public events</title></rect>
+<text class="body" x="594" y="218" font-size="14" text-anchor="middle">18</text>
+<rect x="637" y="91" width="46" height="105" rx="5" fill="url(#warm)"><title>2026-12-19: 7 public events</title></rect>
+<text class="body" x="660" y="83" font-size="15" text-anchor="middle">7</text>
+<text class="body" x="660" y="218" font-size="14" text-anchor="middle">19</text>
+<rect x="703" y="192" width="46" height="4" rx="5" class="zero"><title>2026-12-20: 0 public events</title></rect>
+<text class="body" x="726" y="218" font-size="14" text-anchor="middle">20</text>
+<rect x="769" y="192" width="46" height="4" rx="5" class="zero"><title>2026-12-21: 0 public events</title></rect>
+<text class="body" x="792" y="218" font-size="14" text-anchor="middle">21</text>
+<rect x="835" y="192" width="46" height="4" rx="5" class="zero"><title>2026-12-22: 0 public events</title></rect>
+<text class="body" x="858" y="218" font-size="14" text-anchor="middle">22</text>
+<rect x="901" y="192" width="46" height="4" rx="5" class="zero"><title>2026-12-23: 0 public events</title></rect>
+<text class="body" x="924" y="218" font-size="14" text-anchor="middle">23</text>
+<text class="body" x="35" y="250" font-size="15">10 Dec - 23 Dec 2026 UTC | API events, not contribution totals | profile excluded</text></g>
 <g font-family="Arial, Helvetica, sans-serif">
 <text class="head" x="35" y="289" font-size="24" font-weight="700">AghaTrail</text>
 <text class="body" x="965" y="289" font-size="17" text-anchor="end">Active trail | 7 public events</text>
-<rect x="55" y="328" width="96" height="40" rx="8" class="zero"><title>2026-12-09: 0 public events</title></rect>
-<text x="103" y="353" font-size="15" text-anchor="middle" class="body">09 / 0</text>
-<rect x="185" y="328" width="96" height="40" rx="8" class="zero"><title>2026-12-10: 0 public events</title></rect>
-<text x="233" y="353" font-size="15" text-anchor="middle" class="body">10 / 0</text>
-<rect x="315" y="328" width="96" height="40" rx="8" class="zero"><title>2026-12-11: 0 public events</title></rect>
-<text x="363" y="353" font-size="15" text-anchor="middle" class="body">11 / 0</text>
-<rect x="445" y="328" width="96" height="40" rx="8" class="zero"><title>2026-12-12: 0 public events</title></rect>
-<text x="493" y="353" font-size="15" text-anchor="middle" class="body">12 / 0</text>
-<rect x="575" y="328" width="96" height="40" rx="8" class="zero"><title>2026-12-13: 0 public events</title></rect>
-<text x="623" y="353" font-size="15" text-anchor="middle" class="body">13 / 0</text>
-<rect x="705" y="328" width="96" height="40" rx="8" class="zero"><title>2026-12-14: 0 public events</title></rect>
-<text x="753" y="353" font-size="15" text-anchor="middle" class="body">14 / 0</text>
-<rect x="835" y="328" width="96" height="40" rx="8" class="zero"><title>2026-12-15: 0 public events</title></rect>
-<text x="883" y="353" font-size="15" text-anchor="middle" class="body">15 / 0</text>
-<rect x="835" y="396" width="96" height="40" rx="8" class="zero"><title>2026-12-16: 0 public events</title></rect>
-<text x="883" y="421" font-size="15" text-anchor="middle" class="body">16 / 0</text>
-<rect x="705" y="396" width="96" height="40" rx="8" class="zero"><title>2026-12-17: 0 public events</title></rect>
-<text x="753" y="421" font-size="15" text-anchor="middle" class="body">17 / 0</text>
-<rect x="575" y="396" width="96" height="40" rx="8" class="zero"><title>2026-12-18: 0 public events</title></rect>
-<text x="623" y="421" font-size="15" text-anchor="middle" class="body">18 / 0</text>
-<rect x="445" y="396" width="96" height="40" rx="8" fill="#C54B39"><title>2026-12-19: 7 public events</title></rect>
-<text x="493" y="421" font-size="15" text-anchor="middle" fill="#FFFFFF">19 / 7</text>
-<rect x="315" y="396" width="96" height="40" rx="8" class="zero"><title>2026-12-20: 0 public events</title></rect>
-<text x="363" y="421" font-size="15" text-anchor="middle" class="body">20 / 0</text>
-<rect x="185" y="396" width="96" height="40" rx="8" class="zero"><title>2026-12-21: 0 public events</title></rect>
-<text x="233" y="421" font-size="15" text-anchor="middle" class="body">21 / 0</text>
-<rect x="55" y="396" width="96" height="40" rx="8" class="zero"><title>2026-12-22: 0 public events</title></rect>
-<text x="103" y="421" font-size="15" text-anchor="middle" class="body">22 / 0</text>
+<rect x="55" y="328" width="96" height="40" rx="8" class="zero"><title>2026-12-10: 0 public events</title></rect>
+<text x="103" y="353" font-size="15" text-anchor="middle" class="body">10 / 0</text>
+<rect x="185" y="328" width="96" height="40" rx="8" class="zero"><title>2026-12-11: 0 public events</title></rect>
+<text x="233" y="353" font-size="15" text-anchor="middle" class="body">11 / 0</text>
+<rect x="315" y="328" width="96" height="40" rx="8" class="zero"><title>2026-12-12: 0 public events</title></rect>
+<text x="363" y="353" font-size="15" text-anchor="middle" class="body">12 / 0</text>
+<rect x="445" y="328" width="96" height="40" rx="8" class="zero"><title>2026-12-13: 0 public events</title></rect>
+<text x="493" y="353" font-size="15" text-anchor="middle" class="body">13 / 0</text>
+<rect x="575" y="328" width="96" height="40" rx="8" class="zero"><title>2026-12-14: 0 public events</title></rect>
+<text x="623" y="353" font-size="15" text-anchor="middle" class="body">14 / 0</text>
+<rect x="705" y="328" width="96" height="40" rx="8" class="zero"><title>2026-12-15: 0 public events</title></rect>
+<text x="753" y="353" font-size="15" text-anchor="middle" class="body">15 / 0</text>
+<rect x="835" y="328" width="96" height="40" rx="8" class="zero"><title>2026-12-16: 0 public events</title></rect>
+<text x="883" y="353" font-size="15" text-anchor="middle" class="body">16 / 0</text>
+<rect x="835" y="396" width="96" height="40" rx="8" class="zero"><title>2026-12-17: 0 public events</title></rect>
+<text x="883" y="421" font-size="15" text-anchor="middle" class="body">17 / 0</text>
+<rect x="705" y="396" width="96" height="40" rx="8" class="zero"><title>2026-12-18: 0 public events</title></rect>
+<text x="753" y="421" font-size="15" text-anchor="middle" class="body">18 / 0</text>
+<rect x="575" y="396" width="96" height="40" rx="8" fill="#C54B39"><title>2026-12-19: 7 public events</title></rect>
+<text x="623" y="421" font-size="15" text-anchor="middle" fill="#FFFFFF">19 / 7</text>
+<rect x="445" y="396" width="96" height="40" rx="8" class="zero"><title>2026-12-20: 0 public events</title></rect>
+<text x="493" y="421" font-size="15" text-anchor="middle" class="body">20 / 0</text>
+<rect x="315" y="396" width="96" height="40" rx="8" class="zero"><title>2026-12-21: 0 public events</title></rect>
+<text x="363" y="421" font-size="15" text-anchor="middle" class="body">21 / 0</text>
+<rect x="185" y="396" width="96" height="40" rx="8" class="zero"><title>2026-12-22: 0 public events</title></rect>
+<text x="233" y="421" font-size="15" text-anchor="middle" class="body">22 / 0</text>
+<rect x="55" y="396" width="96" height="40" rx="8" class="zero"><title>2026-12-23: 0 public events</title></rect>
+<text x="103" y="421" font-size="15" text-anchor="middle" class="body">23 / 0</text>
 <defs><linearGradient id="aghaBody" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#FFE7A0"/><stop offset="1" stop-color="#F6A34B"/></linearGradient><linearGradient id="aghaHead" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#FFF1C2"/><stop offset="1" stop-color="#FFB64E"/></linearGradient></defs>
 <path d="M103 316 H883 Q912 316 912 344 V356 Q912 384 883 384 H103 Q74 384 74 356 V344 Q74 316 103 316 Z" fill="none" stroke="#E4A36B" stroke-width="2" stroke-dasharray="3 7" opacity=".45"/>
 <style>.agha-still{display:none}@media(prefers-reduced-motion:reduce){.agha-moving{display:none}.agha-still{display:inline}}</style>
